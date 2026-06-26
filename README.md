@@ -1,1 +1,3 @@
-# Shane
+# Hi there
+My name is Shane, I am a rising senior at Senn high school. The first piece of technology is a phone. My hometown is Togo, situated in the west part of Africa. My interest are software engineering and quantum computing. People can contact me through email at nwakashane845@gmail.com.
+I am a sociable and very intuitive person, tremendously passioned about software engineering and quantum computing and machine learning . Programing for me is a leverage to materialize ideas into real solutions, eiter through building apllications, or experiment with algorithms. I am opened minded and always ready for new experiences. 
